@@ -20,7 +20,7 @@ class MainLayout extends ConsumerWidget {
   final Widget child;
 
   void _launchWhatsApp(BuildContext context) async {
-    final Uri whatsappUri = Uri.parse('https://wa.me/5491134272488');
+    final Uri whatsappUri = Uri.parse('https://wa.me/14244475253');
     if (!await launchUrl(whatsappUri)) {
       if (context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
